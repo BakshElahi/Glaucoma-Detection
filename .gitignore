@@ -1,0 +1,29 @@
+# Datasets and Papers
+Dataset/
+archive.zip
+*.csv
+*.docx
+*.pdf
+
+# Model Weights
+best_model.pth
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
