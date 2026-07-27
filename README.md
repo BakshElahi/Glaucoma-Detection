@@ -1,4 +1,4 @@
-# Quality-Adaptive Glaucoma Detection 👁️🔬
+# Quality-Adaptive Glaucoma Detection 
 
 ![Glaucoma Detection Architecture](Glaucoma_Detection_Figures/figure4_Whole-Architecture.drawio.png)
 
