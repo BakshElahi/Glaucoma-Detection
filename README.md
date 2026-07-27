@@ -1,11 +1,5 @@
 # Quality-Adaptive Glaucoma Detection 
 
-![Glaucoma Detection Architecture](Glaucoma_Detection_Figures/figure4_Whole-Architecture.drawio.png)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)](https://pytorch.org/)
-
 ## 📖 Overview
 Glaucoma is one of the leading causes of irreversible blindness worldwide. Early detection is paramount in preventing severe vision loss. This repository contains the official implementation of a **Quality-Adaptive Glaucoma Detection** system. 
 
